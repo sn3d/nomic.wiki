@@ -1,7 +1,10 @@
 - [Installation](./installation)
 - [Nomic DSL](./nomic_dsl)
    - [HDFS](./hdfs)
-      - [resource fact](./hdfs#Resource-fact)
-      - [dir fact](./hdfs#dir-fact)
+      - [Resource fact](./hdfs#Resource-fact)
+      - [Dir fact](./hdfs#dir-fact)
    - [HIVE facts](./hive)
-      - [table fact](./hive#table-fact)
+      - [Table fact](./hive#table-fact)
+      - [Placeholders in script](./hive#placeholders-in-scripts)
+      - [Multiple schemas] (./hive#multiple-schemas)
+      

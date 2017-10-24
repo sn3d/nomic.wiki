@@ -5,6 +5,5 @@
       - [Dir fact](./HDFS#dir-fact)
    - [HIVE](./HIVE)
       - [Table fact](./HIVE#table-fact)
-      - [Placeholders in script](./HIVE#placeholders-in-scripts)
-      - [Multiple schemas](./HIVE#multiple-schemas)
+      - [Schema fact](./HIVE#schema-fact)
       

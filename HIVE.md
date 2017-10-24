@@ -1,5 +1,3 @@
-# Hive
-
 You can declare in descriptor also facts for HIVE. You can declare tables, schemes, you can also ensure the Hive 
 scripts executions. Everything for Hive must be wrapped in `hive` section. 
 

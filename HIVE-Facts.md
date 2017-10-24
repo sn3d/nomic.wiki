@@ -1,9 +1,9 @@
-### Hive facts 
+# Hive
 
 You can declare in descriptor also facts for HIVE. You can declare tables, schemes, you can also ensure the Hive 
 scripts executions. Everything for Hive must be wrapped in `hive` section. 
 
-#### Table fact
+## Table fact
 
 Following example show how to create simple table in default schema you have configured in `nomic.conf`:
 
@@ -29,7 +29,7 @@ STORED AS PARQUET
 LOCATION '/data/authors';
 ``` 
 
-#### Placeholders in scripts
+## Placeholders in scripts
 
 In your hive scripts you can use placeholders they will be replaced with values from descriptor. Values are declared via
 `fields`. This is sometime usefull when you want e.g. place table into some schema.
@@ -72,6 +72,5 @@ hive("${user}_${name}_archive") {
     table 'some_table' from 'some_script.q'
 }
 ```
-This descriptor script will ensure 3 schemas where name of schema will be created as composition of user name, box name
-and some postfix. As you can see, each section might have own `fields` declaration.
+This descriptor script will ensure 3 schemas where name of schema will be created as composition of user name, box name and some postfix. As you can see, each section might have own `fields` declaration.
 

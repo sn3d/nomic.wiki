@@ -1,4 +1,7 @@
 - [Installation](./installation)
 - [Nomic DSL](./nomic_dsl)
    - [HDFS facts](./hdfs_facts)
+      - [resource](./hdfs_facts)
+      - [dir](./hdfs_facts)
    - [HIVE facts](./hive_facts)
+      - [table](./hive_facts)

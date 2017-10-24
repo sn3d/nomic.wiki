@@ -1,5 +1,5 @@
 - [Installation](./installation)
-- [Nomic DSL](./nomic_dsl)
+- [Nomic DSL](./Nomic-DSL)
    - [HDFS](./HDFS)
       - [Resource fact](./HDFS#Resource-fact)
       - [Dir fact](./HDFS#dir-fact)

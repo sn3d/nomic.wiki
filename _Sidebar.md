@@ -1,0 +1,4 @@
+- [Installation](./installation)
+- [Nomic DSL](./nomic_dsl)
+   - [HDFS facts](./hdfs_facts)
+   - [HIVE facts](./hive_facts)

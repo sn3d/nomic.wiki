@@ -53,7 +53,7 @@ STORED AS PARQUET
 LOCATION '${APP_DATA_DIR}/authors';
 ```
 
-#### Multiple schemas
+### Multiple schemas
 
 You can also declare multiple schemas with custom names. Also you can build a schema name as composition of various
 values.

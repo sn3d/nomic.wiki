@@ -26,6 +26,23 @@ CREATE EXTERNAL TABLE authors(
 STORED AS PARQUET
 LOCATION '/data/authors';
 ``` 
+## Schema fact
+
+This fact create schema during installation and drop this schema during uninstall procedure. This fact is useful if you want to declare multiple schemas or if you don't want to rely on default schema. 
+
+```groovy
+hive {
+   schema 'my_schema'
+}
+```
+
+As I mentioned the example above will drop the schema during uninstall process that means also during upgrading. If you want to prevent this, you can mark schema with `keepIt`.
+
+```groovy
+hive {
+   schema 'my_schema' keepIt true
+}
+```
 
 ### Placeholders in scripts
 

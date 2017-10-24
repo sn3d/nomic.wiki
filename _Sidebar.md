@@ -6,5 +6,5 @@
    - [HIVE facts](./hive)
       - [Table fact](./hive#table-fact)
       - [Placeholders in script](./hive#placeholders-in-scripts)
-      - [Multiple schemas] (./hive#multiple-schemas)
+      - [Multiple schemas](./hive#multiple-schemas)
       

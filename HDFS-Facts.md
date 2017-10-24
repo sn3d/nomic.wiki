@@ -1,6 +1,7 @@
+# HDFS Facts
 In `hdfs` section you can declare facts they're operating with HDFS.
 
-# Resource fact
+## Resource fact
 The `resource` fact is declaring which resource from your box will be uploaded 
 to where in HDFS. Let's imagine we've got box archive like:
 
@@ -55,7 +56,7 @@ hdfs("/path/to/app") {
 }
 ```
 
-# Dir fact
+## Dir fact
 
 You can also declare presence of directory via `dir` fact. The declaration will create empty new directory if is not present yet.
 

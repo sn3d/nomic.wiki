@@ -69,9 +69,11 @@ hive {
 }
 ```
 
-### Schema as Hive block
+### Default schema
 
-You can also declare schemas in `hive` block. Also you might have multiple blocks. Also you can build a schema name as composition of various values.
+You can also declare schemas in `hive` block. In this case, the schema will be used as default schema across all facts inside hive block.
+
+Also you might have multiple blocks. The example below demonstrate more complex usage of schemas.
 
 ```groovy
 hive("${user}_${name}_staging") {

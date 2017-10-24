@@ -29,7 +29,7 @@ STORED AS PARQUET
 LOCATION '/data/authors';
 ``` 
 
-## Placeholders in scripts
+### Placeholders in scripts
 
 In your hive scripts you can use placeholders they will be replaced with values from descriptor. Values are declared via
 `fields`. This is sometime usefull when you want e.g. place table into some schema.

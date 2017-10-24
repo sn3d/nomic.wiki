@@ -1,6 +1,6 @@
 In `hdfs` section you can declare facts they're operating with HDFS.
 
-#### Resource fact
+# Resource fact
 The `resource` fact is declaring which resource from your box will be uploaded 
 to where in HDFS. Let's imagine we've got box archive like:
 
@@ -52,5 +52,25 @@ will be removed. Anyway you can mark file by setting property `keepIt` to `true`
 ```groovy
 hdfs("/path/to/app") {
     resource 'some-file.xml' keepIt true
+}
+```
+
+# Dir fact
+
+You can also declare presence of directory via `dir` fact. The declaration will create empty new directory if is not present yet.
+
+```groovy
+hdfs {
+    dir "data"
+}
+```
+
+Because path start without `/` character, the directory will be created in current working directory. This declaration
+also ensure uninstalling that means the folder will be removed when uninstall or upgrade. If you wish to keep it, you 
+can use the `keepIt` parameter:
+
+```groovy
+hdfs {
+    dir "data" keepIt true
 }
 ```

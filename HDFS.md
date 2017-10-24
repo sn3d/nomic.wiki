@@ -1,4 +1,3 @@
-# HDFS
 In `hdfs` section you can declare facts they're working with HDFS.
 
 ## Resource fact

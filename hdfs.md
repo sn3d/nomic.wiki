@@ -1,5 +1,5 @@
-# HDFS Facts
-In `hdfs` section you can declare facts they're operating with HDFS.
+# HDFS
+In `hdfs` section you can declare facts they're working with HDFS.
 
 ## Resource fact
 The `resource` fact is declaring which resource from your box will be uploaded 

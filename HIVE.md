@@ -26,23 +26,6 @@ CREATE EXTERNAL TABLE authors(
 STORED AS PARQUET
 LOCATION '/data/authors';
 ``` 
-## Schema fact
-
-This fact create schema during installation and drop this schema during uninstall procedure. This fact is useful if you want to declare multiple schemas or if you don't want to rely on default schema. 
-
-```groovy
-hive {
-   schema 'my_schema'
-}
-```
-
-As I mentioned the example above will drop the schema during uninstall process that means also during upgrading. If you want to prevent this, you can mark schema with `keepIt`.
-
-```groovy
-hive {
-   schema 'my_schema' keepIt true
-}
-```
 
 ### Placeholders in scripts
 
@@ -68,10 +51,27 @@ STORED AS PARQUET
 LOCATION '${APP_DATA_DIR}/authors';
 ```
 
-### Multiple schemas
+## Schema fact
 
-You can also declare multiple schemas with custom names. Also you can build a schema name as composition of various
-values.
+This fact create schema during installation and drop this schema during uninstall procedure. This fact is useful if you want to declare multiple schemas or if you don't want to rely on default schema. 
+
+```groovy
+hive {
+   schema 'my_schema'
+}
+```
+
+As I mentioned the example above will drop the schema during uninstall process that means also during upgrading. If you want to prevent this, you can mark schema with `keepIt`.
+
+```groovy
+hive {
+   schema 'my_schema' keepIt true
+}
+```
+
+### Schema as Hive block
+
+You can also declare schemas in `hive` block. Also you might have multiple blocks. Also you can build a schema name as composition of various values.
 
 ```groovy
 hive("${user}_${name}_staging") {

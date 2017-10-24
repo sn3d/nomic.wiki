@@ -1,1 +1,10 @@
-Nomic wiki!
+# [Installation](./installation)
+# [Nomic DSL](./Nomic-DSL)
+* [HDFS](./HDFS)
+- [Resource fact](./HDFS#Resource-fact)
+- [Dir fact](./HDFS#dir-fact)
+* [HIVE facts](./HIVE)
+- [Table fact](./HIVE#table-fact)
+- [Placeholders in script](./HIVE#placeholders-in-scripts)
+- [Multiple schemas](./HIVE#multiple-schemas)
+      

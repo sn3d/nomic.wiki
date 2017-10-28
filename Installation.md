@@ -17,14 +17,14 @@ you should see some output without error
 
 The Nomic application is also available as RPM you can easily download from [here](https://bintray.com/sn3d/nomic-rhel/nomic) or install on any Linux distribution with YUM. 
 
-1 First, add the YUM repository:
+1 add the YUM repository:
 
     wget https://bintray.com/sn3d/nomic-rhel/rpm -O bintray-sn3d-nomic-rhel.repo
     sudo mv bintray-sn3d-nomic-rhel.repo /etc/yum.repos.d/
 
-2 Then you can install/ugrade nomic application via YUM
+2 nstall/ugrade nomic application via YUM
 
-    yum install nomic    
+    sudo yum install nomic    
     
 Now you can type `nomic` in shell. You should see the nomic's output. The configuration is placed in `/etc/nomic`. 
 The main application is placed in `/usr/share/nomic` folder.        

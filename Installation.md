@@ -13,7 +13,7 @@ you should see some output without error
     cd /where/to/install/nomic-{version}
     ./bin/nomic
 
-## Linux installation from RPM
+## Linux installation(RPM)
 
 The Nomic application is also available as RPM you can easily download from [here](https://bintray.com/sn3d/nomic-rhel/nomic) or install on any Linux distribution with YUM. 
 

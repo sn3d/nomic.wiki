@@ -15,7 +15,9 @@ you should see some output without error
 
 ## Linux installation from RPM
 
-The Nomic application is also available as RPM you can easily install or deploy RedHat satellites. All you need is executing:
+The Nomic application is also available as RPM you can easily download from [here](https://bintray.com/sn3d/nomic-rhel/nomic) or install on any Linux distribution with YUM. First, add the YUM repository:
+
+
 
     rpm -Uvh ./nomic-dist/build/distributions/wd-nomic-*.noarch.rpm
     

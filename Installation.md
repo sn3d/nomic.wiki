@@ -1,6 +1,8 @@
+Before you start working with Nomic application, you have to get the distribution package (depends on you and your environment) and install it.
+
 ## Standalone installation.
 
-The standalone distribution is available as TAR and ZIP archives. All you need to do is just unzip/untar the archive 
+The standalone distribution is available as TAR and ZIP archives that can be downloaded from (Bintray)[https://bintray.com/sn3d/nomic-repo/nomic-app]. All you need to do is just unzip/untar the archive 
 
     mkdir /where/to/install
     tar -xzf ./nomic-dist/build/distributions/nomic-*.tar -C /where/to/install
